@@ -30,6 +30,6 @@ I lead web and full-stack delivery for four SaaS products at [Enso Web Works](ht
 
 `TypeScript` `React 19` `Next.js 16` `Tailwind CSS 4` `TanStack Query` `Zustand` `Zod` · `Node.js` `NestJS` `FastAPI` `PostgreSQL` `Redis` · `Vitest` `Jest` `Playwright` `axe-core` · `Flutter`
 
-**Elsewhere** — [kaushalmishra.com](https://kaushalmishra.com) · [LinkedIn](https://linkedin.com/in/kaushal-mishra) · kaushalm0107@gmail.com
+**Elsewhere** — [kaushalmishra.com](https://kaushalmishra.com) · [LinkedIn](https://www.linkedin.com/in/kaushal--mishra) · kaushalm0107@gmail.com
 
 Open to Senior Frontend / Full-Stack Engineer roles — remote, hybrid or Mumbai.
