@@ -14,7 +14,7 @@ I lead end-to-end delivery for four AI SaaS products at [Enso Web Works](https:/
 
 | Product | What I built |
 | --- | --- |
-| InfoContracts | Contract lifecycle module (~210 API routes), contract assistant, Aadhaar eSign and e-stamping, public API and wallet billing |
+| InfoContracts | Contract lifecycle module (~250 API routes), contract assistant, Aadhaar eSign and e-stamping, public API and wallet billing |
 | InfoQueries | Largest contributor to the web client: streaming chat, document grounding with citations, Figma V2 revamp, RTL localization |
 | InfoLegacy | Profile co-admins, corrections workflow, sharing, activity log, data export |
 | Icegram Express · Putler | Full-stack features for an email marketing plugin used by 100,000+ businesses and an analytics product used by 7,000+ stores |
