@@ -1,7 +1,7 @@
 ### Hi, I'm Kaushal 👋
 
-Senior Frontend Engineer in **Mumbai** with 6+ years shipping production React and Next.js products.
-I lead web and full-stack delivery for four SaaS products at [Enso Web Works](https://ensowebworks.com), a platform with 20,000+ users.
+Senior Full Stack Engineer in **Mumbai** with 6+ years shipping production web products, from NestJS, FastAPI and PostgreSQL backends to Next.js frontends and AI/RAG features.
+I lead end-to-end delivery for four AI SaaS products at [Enso Web Works](https://ensowebworks.com), a platform with 20,000+ users.
 
 **What I'm good at**
 
@@ -17,7 +17,7 @@ I lead web and full-stack delivery for four SaaS products at [Enso Web Works](ht
 | InfoContracts | Contract lifecycle module (~210 API routes), contract assistant, Aadhaar eSign and e-stamping, public API and wallet billing |
 | InfoQueries | Largest contributor to the web client: streaming chat, document grounding with citations, Figma V2 revamp, RTL localization |
 | InfoLegacy | Profile co-admins, corrections workflow, sharing, activity log, data export |
-| Icegram Express · Putler | UI for an email marketing plugin used by 100,000+ businesses and an analytics product used by 7,000+ stores |
+| Icegram Express · Putler | Full-stack features for an email marketing plugin used by 100,000+ businesses and an analytics product used by 7,000+ stores |
 
 **Open source**
 
@@ -32,4 +32,4 @@ I lead web and full-stack delivery for four SaaS products at [Enso Web Works](ht
 
 **Elsewhere** — [kaushalmishra.com](https://kaushalmishra.com) · [LinkedIn](https://www.linkedin.com/in/kaushal--mishra) · kaushalm0107@gmail.com
 
-Open to Senior Frontend / Full-Stack Engineer roles — remote, hybrid or Mumbai.
+Open to Senior Full Stack Engineer roles — remote, hybrid or Mumbai.
